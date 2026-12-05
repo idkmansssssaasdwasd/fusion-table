@@ -12,7 +12,7 @@
 
 ## Features
 - Craft recipe unchanged (netherite / nether star / diamond blocks / enchanting table / crying obsidian).
-- Right-click a placed Fusion Table: base weapon + sacrifice weapon + FUSE button.
+- Right-click a placed Fusion Table: 6-row GUI with live result preview, cost panels, FUSE button and a 5-page in-game Guide. No commands needed.
 - Anvil can no longer add enchantments the item cannot naturally hold (fusion-only).
 - Riptide: right-click a mace or sword in rain/water to launch.
 - Channeling: lightning on hit (melee + bow/crossbow arrows) in rain (config: thunder only).

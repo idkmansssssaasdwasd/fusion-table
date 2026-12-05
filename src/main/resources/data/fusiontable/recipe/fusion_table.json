@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NSN",
+    "DED",
+    "OOO"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "S": "minecraft:nether_star",
+    "D": "minecraft:diamond_block",
+    "E": "minecraft:enchanting_table",
+    "O": "minecraft:crying_obsidian"
+  },
+  "result": {
+    "id": "minecraft:enchanting_table",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": { "fusion_table": 1 },
+      "minecraft:custom_name": { "text": "Fusion Table", "color": "light_purple", "italic": false },
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:lore": [
+        { "text": "Fuse the enchantments of two weapons.", "color": "gray", "italic": false },
+        { "text": "Place it, then right-click.", "color": "dark_gray", "italic": false }
+      ]
+    }
+  }
+}

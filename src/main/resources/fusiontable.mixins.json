@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "me.server.fusiontable.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["AnvilMenuMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
